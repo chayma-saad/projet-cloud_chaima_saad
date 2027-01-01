@@ -67,3 +67,10 @@ docker compose down
 
 ## Preuves
 Voir le dossier `docs/`.
+
+## Version remise
+```bash
+git clone https://github.com/chayma-saad/projet-cloud_chaima_saad.git
+cd projet-cloud_chaima_saad
+git checkout v1.0
+```
